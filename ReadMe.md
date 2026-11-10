@@ -1,4 +1,4 @@
-# StringInt-Benchmarks
+# stringint-benchmarks
 Here's a few benchmarks on a few common operating system/compiler platforms. Although feel free to try it out on more and let us know if you do/what scores you get! Cheers! (Click each of the badges below to be taken to the respective benchmarks). Also we will add some instructions for building below.
 
 ### The Libraries
