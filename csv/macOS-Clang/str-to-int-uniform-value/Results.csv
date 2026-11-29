@@ -1,0 +1,14 @@
+# str-to-int-uniform-value Stage Results
+#CPU: Apple M1 (Virtual)-NEON
+#OS: macOS-25.6.0
+#Compiler: Clang-23.1.6
+
+# str-to-int-uniform-value Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,60,1200,true,5,20,10,100000,30
+
+Library,Wins,Ties,Losses
+vn::from_chars,51,3,10
+std::from_chars,9,6,49
+strtoll/strtoull,0,3,61

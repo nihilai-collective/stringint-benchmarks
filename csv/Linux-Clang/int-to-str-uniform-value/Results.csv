@@ -1,0 +1,13 @@
+# int-to-str-uniform-value Stage Results
+#CPU: AMD EPYC 9V74 80-Core Processor-AVX512
+#OS: Linux-7.0.0-1020-azure
+#Compiler: Clang-24.0.0
+
+# int-to-str-uniform-value Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,60,1200,true,5,20,10,100000,30
+
+Library,Wins,Ties,Losses
+vn (unchecked core),58,1,5
+jeaiii::to_text,5,1,58

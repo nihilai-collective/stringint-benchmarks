@@ -1,0 +1,4 @@
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+vn::from_chars,157.353,1.16907,853.671ms,100000,30,1.5061e+09,606073,3.39683,Win,true
+std::from_chars,135.299,0.155786,814.476ms,100000,30,3.61738e+07,704867,0.00489017,Loss,true
+strtoll/strtoull,98.3586,0.138792,1196.8ms,100000,30,5.43282e+07,969589,0.0739972,Loss,true
