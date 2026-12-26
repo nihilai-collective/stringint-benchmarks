@@ -16,7 +16,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 120.211 | 2.55935 | 1.0261ms | 100 | 30 | 12367.8 | 793.333 | 1.2766 | 20.0617 | 1(Win) | true |
 | std::from_chars | 95.6864 | 2.47566 | 1.2993ms | 100 | 30 | 18264.4 | 996.667 | 0.293501 | 24.9837 | 2(Loss) | true |
@@ -27,7 +27,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 135.787 | 1.13759 | 8.6364ms | 1000 | 30 | 191506 | 7023.33 | 1.17261 | 18.1851 | 1(Win) | true |
 | std::from_chars | 110.251 | 0.50706 | 10.6052ms | 1000 | 48 | 92340.4 | 8650 | 0.115473 | 22.3945 | 2(Loss) | true |
@@ -38,7 +38,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 128.401 | 0.750408 | 89.6461ms | 10000 | 30 | 9.31926e+06 | 74273.3 | 0.00617128 | 19.2779 | 1(Win) | true |
 | std::from_chars | 108.747 | 0.507472 | 104.798ms | 10000 | 30 | 5.94171e+06 | 87696.7 | 0.0270893 | 22.7653 | 2(Loss) | true |
@@ -49,7 +49,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 136.418 | 0.198999 | 859.564ms | 100000 | 30 | 5.80607e+07 | 699083 | 0.363438 | 18.148 | 1(Win) | true |
 | std::from_chars | 103.406 | 0.3008 | 1103.58ms | 100000 | 30 | 2.3088e+08 | 922263 | 0.238695 | 23.9403 | 2(Loss) | true |
@@ -60,7 +60,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-negative-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-negative-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 157.199 | 5.5285 | 0.7493ms | 100 | 30 | 33747.1 | 606.667 | 1.08696 | 14.7923 | 1(Win) | true |
 | std::from_chars DID NOT CONVERGE | 122.397 | 2.85856 | 0.9696ms | 100 | 48 | 23812.1 | 779.167 | 6.25 | 19.5733 | -(Loss) | false |
@@ -71,7 +71,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-negative-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-negative-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 215.601 | 1.33057 | 5.086ms | 1000 | 30 | 103920 | 4423.33 | 0.450113 | 11.4312 | 1(Win) | true |
 | std::from_chars | 150.422 | 0.674719 | 7.5903ms | 1000 | 30 | 54896.6 | 6340 | 0.782473 | 16.3816 | 2(Loss) | true |
@@ -82,7 +82,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-negative-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-negative-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 226.313 | 0.76583 | 51.3172ms | 10000 | 48 | 4.99904e+06 | 42139.6 | 0.523815 | 10.9302 | 1(Win) | true |
 | std::from_chars | 158.356 | 0.433125 | 72.0508ms | 10000 | 30 | 2.04116e+06 | 60223.3 | 0.0166021 | 15.6301 | 2(Loss) | true |
@@ -93,7 +93,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-negative-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-negative-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 244.953 | 0.401548 | 467.357ms | 100000 | 30 | 7.33215e+07 | 389330 | 0.132561 | 10.1065 | 1(Win) | true |
 | std::from_chars | 153.155 | 0.27584 | 757.563ms | 100000 | 48 | 1.4161e+08 | 622685 | 0.317712 | 16.1646 | 2(Loss) | true |
@@ -104,7 +104,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 183.399 | 5.63881 | 0.7001ms | 100 | 30 | 25793.1 | 520 | 1.88679 | 12.9123 | 1(Win) | true |
 | std::from_chars | 132.685 | 2.7371 | 0.928ms | 100 | 48 | 18577.1 | 718.75 | 2.67857 | 17.781 | 2(Loss) | true |
@@ -115,7 +115,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 254.88 | 1.12771 | 4.6496ms | 1000 | 48 | 85461 | 3741.67 | 0.0445236 | 9.67452 | 1(Win) | true |
 | std::from_chars | 159.444 | 0.55579 | 7.3579ms | 1000 | 48 | 53045.2 | 5981.25 | 0.132533 | 15.4535 | 2(Loss) | true |
@@ -126,7 +126,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 262.455 | 1.57996 | 44.2929ms | 10000 | 30 | 9.88792e+06 | 36336.7 | 0.897816 | 9.42759 | 1(Win) | true |
 | std::from_chars | 155.626 | 0.750318 | 73.9281ms | 10000 | 30 | 6.34234e+06 | 61280 | 0.141228 | 15.8984 | 2(Loss) | true |
@@ -137,7 +137,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int8-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 265.187 | 0.369948 | 443.382ms | 100000 | 30 | 5.31005e+07 | 359623 | 0.0201559 | 9.33474 | 1(Win) | true |
 | std::from_chars | 157.339 | 0.6761 | 721.702ms | 100000 | 30 | 5.03813e+08 | 606127 | 0.375917 | 15.7339 | 2(Loss) | true |
@@ -148,7 +148,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint8-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint8-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars STATISTICAL TIE | 153.098 | 3.14309 | 0.8061ms | 100 | 48 | 18399.8 | 622.917 | 1.5625 | 15.6202 | 1(Tie) | true |
 | std::from_chars STATISTICAL TIE | 149.792 | 4.73206 | 0.8058ms | 100 | 30 | 27229.9 | 636.667 | 3.24324 | 15.8417 | 1(Tie) | true |
@@ -159,7 +159,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint8-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint8-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 199.653 | 0.966343 | 5.9201ms | 1000 | 30 | 63919.5 | 4776.67 | 0.0087222 | 12.3369 | 1(Win) | true |
 | std::from_chars | 183.546 | 0.653269 | 6.3687ms | 1000 | 48 | 55301.4 | 5195.83 | 0.0481386 | 13.399 | 2(Loss) | true |
@@ -170,7 +170,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint8-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint8-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 213.064 | 1.15959 | 59.9959ms | 10000 | 30 | 8.08179e+06 | 44760 | 1.47299 | 11.6067 | 1(Win) | true |
 | std::from_chars | 196.913 | 0.855763 | 58.1858ms | 10000 | 48 | 8.24517e+06 | 48431.2 | 0.299355 | 12.5632 | 2(Loss) | true |
@@ -181,7 +181,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint8-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint8-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 196.489 | 0.224258 | 599.634ms | 100000 | 30 | 3.55419e+07 | 485357 | 0.149494 | 12.5997 | 1(Win) | true |
 | std::from_chars | 187.617 | 0.3762 | 651.897ms | 100000 | 30 | 1.09702e+08 | 508310 | 0.575782 | 13.1958 | 2(Loss) | true |
@@ -192,7 +192,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 180.577 | 1.90992 | 1.3293ms | 200 | 48 | 19534.6 | 1056.25 | 2.54854 | 13.4273 | 1(Win) | true |
 | std::from_chars | 168.295 | 2.29128 | 1.4288ms | 200 | 30 | 20229.9 | 1133.33 | 1.27042 | 14.2857 | 2(Loss) | true |
@@ -203,7 +203,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 215.52 | 0.397193 | 10.801ms | 2000 | 30 | 37069 | 8850 | 0.520587 | 11.439 | 1(Win) | true |
 | std::from_chars | 196.499 | 0.359377 | 12.0745ms | 2000 | 30 | 36505.7 | 9706.67 | 0.74983 | 12.5627 | 2(Loss) | true |
@@ -214,7 +214,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 209.009 | 0.433278 | 110.359ms | 20000 | 30 | 4.69013e+06 | 91256.7 | 0.714441 | 11.8413 | 1(Win) | true |
 | std::from_chars | 196.35 | 0.580194 | 116.928ms | 20000 | 30 | 9.52938e+06 | 97140 | 0.811208 | 12.6057 | 2(Loss) | true |
@@ -225,7 +225,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 212.337 | 0.261149 | 1136.6ms | 200000 | 30 | 1.65084e+08 | 898263 | 0.525234 | 11.6595 | 1(Win) | true |
 | std::from_chars | 199.128 | 0.188135 | 1177.88ms | 200000 | 30 | 9.74219e+07 | 957850 | 0.495609 | 12.433 | 2(Loss) | true |
@@ -236,7 +236,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-negative-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-negative-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 254.313 | 3.82236 | 0.9888ms | 200 | 30 | 24655.2 | 750 | 0.896861 | 9.33333 | 1(Win) | true |
 | std::from_chars | 224.394 | 2.80231 | 1.1048ms | 200 | 48 | 27234 | 850 | 2 | 10.7054 | 2(Loss) | true |
@@ -247,7 +247,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-negative-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-negative-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 332.677 | 0.68622 | 7.1833ms | 2000 | 30 | 46436.8 | 5733.33 | 0.916758 | 7.40208 | 1(Win) | true |
 | std::from_chars | 290.312 | 0.541954 | 8.0309ms | 2000 | 30 | 38034.5 | 6570 | 0.0507614 | 8.49068 | 2(Loss) | true |
@@ -258,7 +258,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-negative-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-negative-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 325.301 | 0.858787 | 70.197ms | 20000 | 30 | 7.60644e+06 | 58633.3 | 0.428204 | 7.60633 | 1(Win) | true |
 | std::from_chars | 289.021 | 0.81365 | 78.8508ms | 20000 | 30 | 8.64961e+06 | 65993.3 | 0.517872 | 8.56309 | 2(Loss) | true |
@@ -269,7 +269,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-negative-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-negative-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 314.997 | 0.250897 | 742.054ms | 200000 | 30 | 6.92405e+07 | 605513 | 0.145189 | 7.85925 | 1(Win) | true |
 | std::from_chars | 273.959 | 0.719002 | 828.271ms | 200000 | 30 | 7.51746e+08 | 696217 | 1.24773 | 9.03669 | 2(Loss) | true |
@@ -280,7 +280,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars STATISTICAL TIE | 236.448 | 4.3244 | 1.0519ms | 200 | 30 | 36505.7 | 806.667 | 0 | 9.8795 | 1(Tie) | true |
 | std::from_chars STATISTICAL TIE | 230.728 | 3.22581 | 1.1403ms | 200 | 30 | 21333.3 | 826.667 | 0.8 | 10.2955 | 1(Tie) | true |
@@ -291,7 +291,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 330.372 | 0.728427 | 7.2204ms | 2000 | 30 | 53057.5 | 5773.33 | 0.100937 | 7.44593 | 1(Win) | true |
 | std::from_chars | 281.458 | 0.777254 | 8.4202ms | 2000 | 30 | 83229.9 | 6776.67 | 0.343137 | 8.75715 | 2(Loss) | true |
@@ -302,7 +302,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 315.623 | 0.691928 | 72.5694ms | 20000 | 48 | 8.39241e+06 | 60431.2 | 0.129101 | 7.83965 | 1(Win) | true |
 | std::from_chars | 294.903 | 0.975786 | 77.4416ms | 20000 | 48 | 1.91184e+07 | 64677.1 | 0.153733 | 8.39225 | 2(Loss) | true |
@@ -313,7 +313,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int16-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 344.851 | 0.212446 | 674.886ms | 200000 | 48 | 6.62729e+07 | 553094 | 0.266197 | 7.17915 | 1(Win) | true |
 | std::from_chars | 280.991 | 0.52905 | 832.845ms | 200000 | 30 | 3.86892e+08 | 678793 | 0.623095 | 8.81073 | 2(Loss) | true |
@@ -324,7 +324,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint16-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint16-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars STATISTICAL TIE | 291.941 | 5.94995 | 0.8474ms | 200 | 30 | 45333.3 | 653.333 | 1.38365 | 8.17533 | 1(Tie) | true |
 | std::from_chars STATISTICAL TIE | 275.098 | 5.52939 | 0.8913ms | 200 | 30 | 44092 | 693.333 | 0.478469 | 8.53183 | 1(Tie) | true |
@@ -335,7 +335,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint16-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint16-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | std::from_chars STATISTICAL TIE | 427.617 | 0.70246 | 5.528ms | 2000 | 48 | 47123.2 | 4460.42 | 0.288748 | 5.77025 | 1(Tie) | true |
 | vn::from_chars STATISTICAL TIE | 425.827 | 0.734098 | 5.5201ms | 2000 | 48 | 51897.2 | 4479.17 | 0.167162 | 5.77518 | 1(Tie) | true |
@@ -346,7 +346,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint16-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint16-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 426.859 | 0.892415 | 53.5488ms | 20000 | 48 | 7.63248e+06 | 44683.3 | 0.0372856 | 5.79534 | 1(Win) | true |
 | std::from_chars | 399.808 | 1.37427 | 66.2402ms | 20000 | 30 | 1.28951e+07 | 47706.7 | 0.788732 | 6.18925 | 2(Loss) | true |
@@ -357,7 +357,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint16-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint16-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 417.18 | 0.228858 | 557.906ms | 200000 | 48 | 5.25515e+07 | 457200 | 0.0809929 | 5.93437 | 1(Win) | true |
 | std::from_chars | 408.098 | 0.388877 | 563.661ms | 200000 | 48 | 1.58561e+08 | 467375 | 0.665901 | 6.06616 | 2(Loss) | true |
@@ -368,7 +368,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars STATISTICAL TIE | 289.266 | 1.91122 | 1.6925ms | 400 | 48 | 30492 | 1318.75 | 0.845865 | 8.41182 | 1(Tie) | true |
 | std::from_chars STATISTICAL TIE | 273.782 | 2.38242 | 1.8123ms | 400 | 30 | 33057.5 | 1393.33 | 0.918519 | 8.87442 | 1(Tie) | true |
@@ -379,7 +379,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 327.348 | 0.457666 | 14.3463ms | 4000 | 30 | 85333.3 | 11653.3 | 0.604317 | 7.56077 | 1(Win) | true |
 | std::from_chars | 315.873 | 0.352168 | 15.1127ms | 4000 | 30 | 54264.4 | 12076.7 | 0.0138026 | 7.82119 | 2(Loss) | true |
@@ -390,7 +390,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | std::from_chars | 297.628 | 0.98308 | 153.333ms | 40000 | 30 | 4.76291e+07 | 128170 | 0.786349 | 8.31696 | 1(Win) | true |
 | vn::from_chars | 286.253 | 0.567773 | 158.123ms | 40000 | 30 | 1.71748e+07 | 133263 | 1.78598 | 8.64675 | 2(Loss) | true |
@@ -401,7 +401,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 315.294 | 0.166719 | 1533.09ms | 400000 | 48 | 1.95299e+08 | 1.20989e+06 | 3.99716 | 7.85221 | 1(Win) | true |
 | std::from_chars | 287.375 | 0.322837 | 1590.17ms | 400000 | 30 | 5.50945e+08 | 1.32743e+06 | 1.1567 | 8.61512 | 2(Loss) | true |
@@ -412,7 +412,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-negative-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-negative-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | std::from_chars STATISTICAL TIE | 361.155 | 2.88722 | 1.3837ms | 400 | 48 | 44641 | 1056.25 | 3.97727 | 6.64448 | 1(Tie) | true |
 | vn::from_chars STATISTICAL TIE | 355.407 | 4.46556 | 1.3267ms | 400 | 30 | 68919.5 | 1073.33 | 1.89873 | 6.93733 | 1(Tie) | true |
@@ -423,7 +423,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-negative-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-negative-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 472.165 | 0.686464 | 10.0622ms | 4000 | 48 | 147642 | 8079.17 | 0.0515464 | 5.22743 | 1(Win) | true |
 | std::from_chars | 463.699 | 0.511198 | 10.1914ms | 4000 | 30 | 53057.5 | 8226.67 | 0.282828 | 5.32587 | 2(Loss) | true |
@@ -434,7 +434,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-negative-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-negative-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 482.199 | 0.532546 | 96.8349ms | 40000 | 48 | 8.51968e+06 | 79110.4 | 0.287872 | 5.13303 | 1(Win) | true |
 | std::from_chars | 455.377 | 0.595723 | 103.991ms | 40000 | 30 | 7.47114e+06 | 83770 | 1.07853 | 5.43534 | 2(Loss) | true |
@@ -445,7 +445,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-negative-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-negative-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 482.358 | 0.165609 | 989.007ms | 400000 | 48 | 8.23357e+07 | 790844 | 0.255707 | 5.13258 | 1(Win) | true |
 | std::from_chars | 459.121 | 0.580637 | 995.982ms | 400000 | 30 | 6.98227e+08 | 830870 | 2.05239 | 5.39228 | 2(Loss) | true |
@@ -456,7 +456,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars STATISTICAL TIE | 375.216 | 4.1136 | 1.2398ms | 400 | 30 | 52471.3 | 1016.67 | 0.651466 | 6.45408 | 1(Tie) | true |
 | std::from_chars STATISTICAL TIE | 366.211 | 2.69404 | 1.284ms | 400 | 48 | 37801.4 | 1041.67 | 0.806452 | 6.6213 | 1(Tie) | true |
@@ -467,7 +467,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 493.493 | 0.754965 | 9.7016ms | 4000 | 30 | 102172 | 7730 | 1.15594 | 5.00105 | 1(Win) | true |
 | std::from_chars | 460.898 | 0.747904 | 10.2301ms | 4000 | 30 | 114954 | 8276.67 | 1.97125 | 5.3562 | 2(Loss) | true |
@@ -478,7 +478,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 509.759 | 0.564272 | 89.9503ms | 40000 | 30 | 5.3492e+06 | 74833.3 | 0.273575 | 4.85541 | 1(Win) | true |
 | std::from_chars | 450.023 | 0.517075 | 102.595ms | 40000 | 48 | 9.22142e+06 | 84766.7 | 0.430473 | 5.49853 | 2(Loss) | true |
@@ -489,7 +489,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int32-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 511.326 | 0.294891 | 934.183ms | 400000 | 30 | 1.45201e+08 | 746040 | 0.0162551 | 4.84144 | 1(Win) | true |
 | std::from_chars | 455.146 | 0.473889 | 1039.34ms | 400000 | 30 | 4.73254e+08 | 838127 | 0.16278 | 5.43893 | 2(Loss) | true |
@@ -500,7 +500,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint32-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint32-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 465.207 | 4.80033 | 1.0743ms | 400 | 30 | 46482.8 | 820 | 2.38095 | 5.04808 | 1(Win) | true |
 | std::from_chars | 411.658 | 3.7998 | 1.1285ms | 400 | 30 | 37195.4 | 926.667 | 2.20588 | 5.707 | 2(Loss) | true |
@@ -511,7 +511,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint32-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint32-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 673.578 | 0.787317 | 7.0268ms | 4000 | 30 | 59643.7 | 5663.33 | 0.643275 | 3.66832 | 1(Win) | true |
 | std::from_chars | 547.302 | 0.718678 | 8.5297ms | 4000 | 30 | 75275.9 | 6970 | 1.18147 | 4.51183 | 2(Loss) | true |
@@ -522,7 +522,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint32-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint32-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 661.46 | 0.753457 | 74.7152ms | 40000 | 48 | 9.06296e+06 | 57670.8 | 0.0563226 | 3.74038 | 1(Win) | true |
 | std::from_chars | 552.214 | 0.755529 | 93.1272ms | 40000 | 30 | 8.172e+06 | 69080 | 2.12525 | 4.48133 | 2(Loss) | true |
@@ -533,7 +533,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint32-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint32-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 675.275 | 0.1961 | 705.013ms | 400000 | 48 | 5.89056e+07 | 564910 | 0.0541828 | 3.66631 | 1(Win) | true |
 | std::from_chars | 554.259 | 0.487334 | 829.274ms | 400000 | 48 | 5.39994e+08 | 688252 | 0.204146 | 4.46681 | 2(Loss) | true |
@@ -544,7 +544,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 597.603 | 3.74964 | 1.5841ms | 800 | 30 | 68747.1 | 1276.67 | 1.32275 | 4.06775 | 1(Win) | true |
 | std::from_chars | 434.311 | 2.75227 | 2.1648ms | 800 | 30 | 70126.4 | 1756.67 | 2.63279 | 5.59504 | 2(Loss) | true |
@@ -555,7 +555,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 752.901 | 0.464399 | 13.0177ms | 8000 | 30 | 66436.8 | 10133.3 | 0.977199 | 3.28421 | 1(Win) | true |
 | std::from_chars | 481.35 | 0.235378 | 19.4992ms | 8000 | 48 | 66808.5 | 15850 | 0.634921 | 5.13972 | 2(Loss) | true |
@@ -566,7 +566,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 751.017 | 0.441108 | 124.983ms | 80000 | 48 | 9.63856e+06 | 101588 | 0.388135 | 3.29549 | 1(Win) | true |
 | std::from_chars | 496.174 | 0.353988 | 195.045ms | 80000 | 48 | 1.42211e+07 | 153765 | 0.0159902 | 4.98929 | 2(Loss) | true |
@@ -577,7 +577,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 738.11 | 0.223373 | 1305.73ms | 800000 | 48 | 2.55882e+08 | 1.03364e+06 | 1.45724 | 3.35413 | 1(Win) | true |
 | std::from_chars | 496.007 | 0.116678 | 1886ms | 800000 | 30 | 9.66279e+07 | 1.53816e+06 | 0.00425309 | 4.99135 | 2(Loss) | true |
@@ -588,7 +588,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-negative-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-negative-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 782.502 | 3.69624 | 1.2891ms | 800 | 48 | 62340.4 | 975 | 3.78289 | 3.02312 | 1(Win) | true |
 | std::from_chars | 529.819 | 3.06251 | 1.7597ms | 800 | 30 | 58344.8 | 1440 | 1.88679 | 4.567 | 2(Loss) | true |
@@ -599,7 +599,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-negative-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-negative-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 1061.17 | 0.950022 | 8.8656ms | 8000 | 48 | 223932 | 7189.58 | 0.36645 | 2.3259 | 1(Win) | true |
 | std::from_chars | 633.671 | 0.582009 | 14.7694ms | 8000 | 30 | 147310 | 12040 | 0.305471 | 3.89792 | 2(Loss) | true |
@@ -610,7 +610,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-negative-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-negative-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 1076.3 | 0.616626 | 85.4521ms | 80000 | 48 | 9.17063e+06 | 70885.4 | 0.00764202 | 2.29932 | 1(Win) | true |
 | std::from_chars | 652.399 | 0.467151 | 141.779ms | 80000 | 48 | 1.43255e+07 | 116944 | 1.07398 | 3.79403 | 2(Loss) | true |
@@ -621,7 +621,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-negative-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-negative-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 1033.74 | 0.209195 | 912.205ms | 800000 | 48 | 1.14419e+08 | 738035 | 0.956115 | 2.39493 | 1(Win) | true |
 | std::from_chars | 673.099 | 0.343794 | 1395.37ms | 800000 | 30 | 4.55554e+08 | 1.13347e+06 | 1.16093 | 3.67813 | 2(Loss) | true |
@@ -632,7 +632,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 665.354 | 4.63233 | 1.343ms | 800 | 30 | 84643.7 | 1146.67 | 4.24242 | 3.57908 | 1(Win) | true |
 | std::from_chars | 547.564 | 2.61918 | 1.8886ms | 800 | 30 | 39954 | 1393.33 | 3.46535 | 4.46104 | 2(Loss) | true |
@@ -643,7 +643,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 1096.11 | 0.815841 | 8.9621ms | 8000 | 48 | 154783 | 6960.42 | 0.729619 | 2.25251 | 1(Win) | true |
 | std::from_chars | 634.725 | 0.379258 | 14.74ms | 8000 | 30 | 62344.8 | 12020 | 0.770501 | 3.88895 | 2(Loss) | true |
@@ -654,7 +654,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 1087.07 | 0.597882 | 85.9638ms | 80000 | 48 | 8.45163e+06 | 70183.3 | 0.0475172 | 2.27673 | 1(Win) | true |
 | std::from_chars DID NOT CONVERGE | 615.671 | 1.29235 | 153.807ms | 80000 | 30 | 7.69417e+07 | 123920 | 13.6283 | 4.02038 | -(Loss) | false |
@@ -665,7 +665,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/int64-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 1110.14 | 0.198907 | 876.815ms | 800000 | 48 | 8.9694e+07 | 687246 | 0.0940625 | 2.23008 | 1(Win) | true |
 | std::from_chars | 629.689 | 0.473802 | 1476.55ms | 800000 | 30 | 9.88651e+08 | 1.21161e+06 | 0.573029 | 3.93161 | 2(Loss) | true |
@@ -676,7 +676,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint64-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint64-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 537.281 | 4.02923 | 1.7622ms | 800 | 30 | 98206.9 | 1420 | 1.16009 | 4.51854 | 1(Win) | true |
 | std::from_chars | 449.67 | 2.37248 | 2.1341ms | 800 | 30 | 48609.2 | 1696.67 | 0.924574 | 5.41437 | 2(Loss) | true |
@@ -687,7 +687,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint64-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint64-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 693.371 | 0.488117 | 13.6082ms | 8000 | 30 | 86540.2 | 11003.3 | 3.9185 | 3.56394 | 1(Win) | true |
 | std::from_chars | 583.584 | 0.403313 | 16.0455ms | 8000 | 30 | 83402.3 | 13073.3 | 0.0510204 | 4.22975 | 2(Loss) | true |
@@ -698,7 +698,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint64-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint64-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 735.576 | 0.439042 | 125.389ms | 80000 | 30 | 6.22097e+06 | 103720 | 0.139204 | 3.36517 | 1(Win) | true |
 | std::from_chars | 584.419 | 0.815386 | 164.174ms | 80000 | 30 | 3.39922e+07 | 130547 | 0.00510699 | 4.23582 | 2(Loss) | true |
@@ -709,7 +709,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/Windows-MSVC/str-to-int-uniform-value/uint64-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/str-to-int-uniform-value/uint64-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
 | vn::from_chars | 719.613 | 0.709003 | 1345.64ms | 800000 | 48 | 2.71219e+09 | 1.06021e+06 | 3.1766 | 3.44041 | 1(Win) | true |
 | std::from_chars | 548.025 | 1.0676 | 1676.67ms | 800000 | 48 | 1.06032e+10 | 1.39216e+06 | 0.465887 | 4.51763 | 2(Loss) | true |
