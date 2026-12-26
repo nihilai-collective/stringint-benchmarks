@@ -16,7 +16,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars | 135.993 | 1.17727 | 1.8825ms | 100 | 30 | 2044.75 | 701.267 | 0.979169 | 1(Win) | true |
 | vn::from_chars | 123.3 | 0.949557 | 0.976708ms | 100 | 48 | 2589.15 | 773.458 | 0.0226205 | 2(Loss) | true |
@@ -27,7 +27,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars | 153.166 | 0.325088 | 7.94917ms | 1000 | 30 | 12291.3 | 6226.4 | 0.179023 | 1(Win) | true |
 | vn::from_chars | 125.989 | 0.343517 | 9.74696ms | 1000 | 30 | 20284.1 | 7569.53 | 0.164967 | 2(Loss) | true |
@@ -38,7 +38,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars STATISTICAL TIE | 134.658 | 1.89387 | 83.656ms | 10000 | 30 | 5.39706e+07 | 70822.1 | 0.98213 | 1(Tie) | true |
 | vn::from_chars STATISTICAL TIE | 129.825 | 0.463415 | 88.5403ms | 10000 | 30 | 3.47653e+06 | 73458.5 | 0.218003 | 1(Tie) | true |
@@ -49,7 +49,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-mixed-sign-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars | 154.631 | 0.297049 | 811.495ms | 100000 | 30 | 1.0069e+08 | 616743 | 0.431428 | 1(Win) | true |
 | vn::from_chars | 129.194 | 0.139464 | 964.587ms | 100000 | 30 | 3.17951e+07 | 738171 | 0.000555424 | 2(Loss) | true |
@@ -60,7 +60,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-negative-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-negative-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 202.007 | 3.97496 | 0.639958ms | 100 | 30 | 10564.6 | 472.1 | 0.589598 | 1(Win) | true |
 | std::from_chars | 140.674 | 3.0478 | 0.883542ms | 100 | 30 | 12807.6 | 677.933 | 0.0245906 | 2(Loss) | true |
@@ -71,7 +71,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-negative-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-negative-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars | 151.435 | 0.427364 | 7.61892ms | 1000 | 48 | 34768.5 | 6297.58 | 0.314066 | 1(Win) | true |
 | vn::from_chars | 135.756 | 2.06529 | 8.19671ms | 1000 | 30 | 631489 | 7024.93 | 0.674995 | 2(Loss) | true |
@@ -82,7 +82,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-negative-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-negative-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 236.153 | 0.138354 | 48.7839ms | 10000 | 48 | 149843 | 40383.8 | 0.142912 | 1(Win) | true |
 | std::from_chars | 150.482 | 0.744908 | 77.1904ms | 10000 | 30 | 6.68589e+06 | 63374.8 | 0.0390423 | 2(Loss) | true |
@@ -93,7 +93,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-negative-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-negative-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 200.561 | 0.197587 | 526.965ms | 100000 | 30 | 2.64817e+07 | 475503 | 0.0084409 | 1(Win) | true |
 | std::from_chars | 131.707 | 0.730864 | 857.321ms | 100000 | 30 | 8.40196e+08 | 724090 | 0.424126 | 2(Loss) | true |
@@ -104,7 +104,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 218.616 | 1.69912 | 0.553042ms | 100 | 30 | 1648.19 | 436.233 | 1.30727 | 1(Win) | true |
 | std::from_chars | 143.951 | 1.10085 | 0.834333ms | 100 | 30 | 1595.71 | 662.5 | 0.965202 | 2(Loss) | true |
@@ -115,7 +115,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 239.162 | 0.532582 | 5.10458ms | 1000 | 30 | 13530.4 | 3987.57 | 0.558157 | 1(Win) | true |
 | std::from_chars | 151.115 | 0.457572 | 7.86833ms | 1000 | 30 | 25016.5 | 6310.93 | 0.243953 | 2(Loss) | true |
@@ -126,7 +126,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 226.316 | 1.93948 | 50.9093ms | 10000 | 30 | 2.00383e+07 | 42139 | 3.23292 | 1(Win) | true |
 | std::from_chars | 131.697 | 1.24854 | 81.7481ms | 10000 | 48 | 3.9237e+07 | 72414.1 | 3.22958 | 2(Loss) | true |
@@ -137,7 +137,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int8-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int8-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 243.166 | 0.426478 | 512.229ms | 100000 | 30 | 8.39283e+07 | 392190 | 3.51728 | 1(Win) | true |
 | std::from_chars | 155.239 | 0.20314 | 839.046ms | 100000 | 30 | 4.67208e+07 | 614328 | 1.91552 | 2(Loss) | true |
@@ -148,7 +148,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint8-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint8-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 174.939 | 1.1341 | 0.708625ms | 100 | 48 | 1834.72 | 545.146 | 0.363257 | 1(Win) | true |
 | std::from_chars | 144.382 | 0.991652 | 0.834542ms | 100 | 48 | 2059.36 | 660.521 | 0.556303 | 2(Loss) | true |
@@ -159,7 +159,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint8-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint8-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 184.928 | 0.411212 | 6.94529ms | 1000 | 30 | 13491.1 | 5157 | 1.08412 | 1(Win) | true |
 | std::from_chars | 126.64 | 1.84795 | 9.64667ms | 1000 | 30 | 580971 | 7530.57 | 0.622875 | 2(Loss) | true |
@@ -170,7 +170,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint8-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint8-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 185.932 | 0.163722 | 66.0207ms | 10000 | 30 | 211558 | 51291.6 | 0.0923029 | 1(Win) | true |
 | std::from_chars | 130.812 | 0.715855 | 84.2731ms | 10000 | 30 | 8.17101e+06 | 72904.2 | 0.0637658 | 2(Loss) | true |
@@ -181,7 +181,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint8-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint8-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 157.353 | 1.16907 | 853.671ms | 100000 | 30 | 1.5061e+09 | 606073 | 3.39683 | 1(Win) | true |
 | std::from_chars | 135.299 | 0.155786 | 814.476ms | 100000 | 30 | 3.61738e+07 | 704867 | 0.00489017 | 2(Loss) | true |
@@ -192,7 +192,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars STATISTICAL TIE | 196.742 | 1.27207 | 1.29075ms | 200 | 30 | 4562.53 | 969.467 | 1.15822 | 1(Tie) | true |
 | std::from_chars STATISTICAL TIE | 193.981 | 1.04958 | 1.24362ms | 200 | 30 | 3195.17 | 983.267 | 2.22838 | 1(Tie) | true |
@@ -203,7 +203,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars | 229.76 | 0.2473 | 11.0205ms | 2000 | 30 | 12643.9 | 8301.5 | 1.59708 | 1(Win) | true |
 | vn::from_chars | 211.95 | 0.269966 | 11.0075ms | 2000 | 48 | 28330.5 | 8999.06 | 0.283749 | 2(Loss) | true |
@@ -214,7 +214,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars | 227.502 | 0.361281 | 103.055ms | 20000 | 30 | 2.75234e+06 | 83838.9 | 0.164514 | 1(Win) | true |
 | vn::from_chars | 212.344 | 0.334983 | 108.705ms | 20000 | 30 | 2.71611e+06 | 89823.7 | 0.168158 | 2(Loss) | true |
@@ -225,7 +225,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-mixed-sign-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 210.509 | 0.20737 | 1111.03ms | 200000 | 30 | 1.05909e+08 | 906065 | 0.031264 | 1(Win) | true |
 | strtoll/strtoull | 121.574 | 0.609224 | 1927.5ms | 200000 | 30 | 2.74066e+09 | 1.56888e+06 | 3.91192 | 2(Loss) | true |
@@ -236,7 +236,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-negative-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-negative-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 317.169 | 2.19565 | 0.819125ms | 200 | 30 | 5230.31 | 601.367 | 0.00554262 | 1(Win) | true |
 | std::from_chars | 181.135 | 1.76041 | 1.33662ms | 200 | 48 | 16494 | 1053 | 2.44519 | 2(Loss) | true |
@@ -247,7 +247,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-negative-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-negative-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 335.356 | 2.01558 | 6.95908ms | 2000 | 30 | 394247 | 5687.53 | 0.0762481 | 1(Win) | true |
 | std::from_chars | 227.101 | 0.431806 | 10.215ms | 2000 | 30 | 39456.6 | 8398.67 | 0.242191 | 2(Loss) | true |
@@ -258,7 +258,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-negative-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-negative-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 321.118 | 1.18204 | 71.2307ms | 20000 | 30 | 1.47883e+07 | 59397.2 | 0.882109 | 1(Win) | true |
 | std::from_chars | 224.035 | 0.6329 | 106.435ms | 20000 | 30 | 8.71004e+06 | 85136.2 | 1.90575 | 2(Loss) | true |
@@ -269,7 +269,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-negative-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-negative-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 348.774 | 0.374324 | 698.753ms | 200000 | 30 | 1.25715e+08 | 546872 | 1.0722 | 1(Win) | true |
 | std::from_chars | 196.54 | 0.465023 | 1214.06ms | 200000 | 30 | 6.10984e+08 | 970464 | 2.80838 | 2(Loss) | true |
@@ -280,7 +280,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 305.16 | 1.46224 | 0.841541ms | 200 | 30 | 2505.9 | 625.033 | 1.5984 | 1(Win) | true |
 | std::from_chars DID NOT CONVERGE | 205.563 | 1.03162 | 1.29958ms | 200 | 30 | 2748.74 | 927.867 | 5.53133 | -(Loss) | false |
@@ -291,7 +291,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 343.971 | 0.397522 | 6.72692ms | 2000 | 48 | 23322.7 | 5545.08 | 0.0634598 | 1(Win) | true |
 | std::from_chars | 226.848 | 1.09718 | 10.2216ms | 2000 | 48 | 408494 | 8408.06 | 0.201828 | 2(Loss) | true |
@@ -302,7 +302,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 333.607 | 0.711404 | 69.3272ms | 20000 | 48 | 7.9408e+06 | 57173.6 | 0.751041 | 1(Win) | true |
 | std::from_chars | 210.331 | 1.26765 | 109.557ms | 20000 | 30 | 3.96435e+07 | 90683.3 | 0.261216 | 2(Loss) | true |
@@ -313,7 +313,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int16-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int16-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 345.049 | 0.330255 | 667.328ms | 200000 | 30 | 9.99814e+07 | 552776 | 0.39989 | 1(Win) | true |
 | std::from_chars DID NOT CONVERGE | 188.33 | 0.579724 | 1100.25ms | 200000 | 30 | 1.03415e+09 | 1.01277e+06 | 5.95977 | -(Loss) | false |
@@ -324,7 +324,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint16-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint16-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 425.787 | 2.34386 | 0.605667ms | 200 | 48 | 5291.53 | 447.958 | 0.461077 | 1(Win) | true |
 | std::from_chars | 286.719 | 3.91284 | 0.898916ms | 200 | 30 | 20326.1 | 665.233 | 1.89421 | 2(Loss) | true |
@@ -335,7 +335,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint16-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint16-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 420.473 | 2.41132 | 5.47967ms | 2000 | 30 | 358935 | 4536.2 | 3.04978 | 1(Win) | true |
 | std::from_chars | 271.19 | 4.8642 | 9.16671ms | 2000 | 30 | 3.51123e+06 | 7033.27 | 0.706356 | 2(Loss) | true |
@@ -346,7 +346,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint16-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint16-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 464.745 | 0.3205 | 49.6676ms | 20000 | 48 | 830481 | 41040.8 | 0.191171 | 1(Win) | true |
 | std::from_chars | 328.264 | 0.641191 | 71.8029ms | 20000 | 30 | 4.16398e+06 | 58104.1 | 0.112373 | 2(Loss) | true |
@@ -357,7 +357,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint16-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint16-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 467.141 | 0.318106 | 556.21ms | 200000 | 30 | 5.06094e+07 | 408303 | 1.22305 | 1(Win) | true |
 | std::from_chars | 239.122 | 0.693907 | 1047.8ms | 200000 | 48 | 1.4705e+09 | 797646 | 3.08222 | 2(Loss) | true |
@@ -368,7 +368,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars DID NOT CONVERGE | 296.602 | 1.92465 | 1.67717ms | 400 | 30 | 18382.3 | 1286.13 | 5.45165 | -(Win) | false |
 | std::from_chars | 246.321 | 1.13488 | 1.91237ms | 400 | 30 | 9266.99 | 1548.67 | 0.00430496 | 2(Loss) | true |
@@ -379,7 +379,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 359.92 | 0.215359 | 12.838ms | 4000 | 30 | 15629.9 | 10598.7 | 0.170484 | 1(Win) | true |
 | std::from_chars | 263.816 | 0.165626 | 17.6157ms | 4000 | 30 | 17206.6 | 14459.7 | 0.457224 | 2(Loss) | true |
@@ -390,7 +390,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 360.27 | 0.384772 | 127.298ms | 40000 | 48 | 7.96732e+06 | 105884 | 0.054051 | 1(Win) | true |
 | std::from_chars | 251.763 | 1.0396 | 184.267ms | 40000 | 30 | 7.44379e+07 | 151519 | 1.48561 | 2(Loss) | true |
@@ -401,7 +401,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-mixed-sign-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars | 164.933 | 0.821881 | 4164.47ms | 400000 | 30 | 1.08404e+10 | 2.31288e+06 | 4.96846 | 1(Win) | true |
 | vn::from_chars | 119.287 | 1.17193 | 4180.15ms | 400000 | 30 | 4.21366e+10 | 3.19791e+06 | 2.19254 | 2(Loss) | true |
@@ -412,7 +412,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-negative-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-negative-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 470.527 | 0.87738 | 1.0165ms | 400 | 48 | 2428.67 | 810.729 | 0.118861 | 1(Win) | true |
 | std::from_chars | 255.74 | 0.544038 | 1.85542ms | 400 | 30 | 1975.62 | 1491.63 | 0.255405 | 2(Loss) | true |
@@ -423,7 +423,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-negative-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-negative-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 456.994 | 1.22905 | 10.5696ms | 4000 | 30 | 315760 | 8347.37 | 1.23133 | 1(Win) | true |
 | std::from_chars | 265.014 | 0.169137 | 17.8937ms | 4000 | 30 | 17782.1 | 14394.3 | 0.0565357 | 2(Loss) | true |
@@ -434,7 +434,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-negative-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-negative-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 491.634 | 0.430715 | 94.0311ms | 40000 | 48 | 5.36114e+06 | 77592.2 | 0.135129 | 1(Win) | true |
 | std::from_chars | 245.076 | 0.654624 | 182.758ms | 40000 | 48 | 4.98361e+07 | 155654 | 0.009461 | 2(Loss) | true |
@@ -445,7 +445,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-negative-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-negative-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars DID NOT CONVERGE | 207.02 | 1.90832 | 3371.82ms | 400000 | 30 | 3.70953e+10 | 1.84267e+06 | 9.85215 | -(Win) | false |
 | vn::from_chars | 136.614 | 1.24839 | 4133.13ms | 400000 | 30 | 3.64547e+10 | 2.79232e+06 | 2.89408 | 2(Loss) | true |
@@ -456,7 +456,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars DID NOT CONVERGE | 390.717 | 8.17274 | 1.27742ms | 400 | 30 | 191008 | 976.333 | 9.00548 | -(Win) | false |
 | std::from_chars | 225.682 | 1.6284 | 2.18187ms | 400 | 30 | 22728.4 | 1690.3 | 2.09592 | 2(Loss) | true |
@@ -467,7 +467,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 452.711 | 3.15974 | 10.3258ms | 4000 | 30 | 2.12667e+06 | 8426.33 | 0.281652 | 1(Win) | true |
 | std::from_chars | 252.746 | 1.06064 | 18.0653ms | 4000 | 30 | 768793 | 15093 | 0.240069 | 2(Loss) | true |
@@ -478,7 +478,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 506.032 | 0.47053 | 93.4233ms | 40000 | 30 | 3.77452e+06 | 75384.6 | 0.882524 | 1(Win) | true |
 | std::from_chars | 256.424 | 0.410846 | 184.465ms | 40000 | 30 | 1.12068e+07 | 148765 | 0.100516 | 2(Loss) | true |
@@ -489,7 +489,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int32-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int32-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars DID NOT CONVERGE | 174.662 | 1.02407 | 3682.97ms | 400000 | 30 | 1.50072e+10 | 2.18404e+06 | 9.59219 | -(Win) | false |
 | vn::from_chars DID NOT CONVERGE | 125.113 | 1.41623 | 4204.55ms | 400000 | 30 | 5.59379e+10 | 3.04901e+06 | 10.7967 | -(Loss) | false |
@@ -500,7 +500,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint32-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint32-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 616.309 | 3.03295 | 0.819792ms | 400 | 48 | 16915.9 | 618.958 | 2.27488 | 1(Win) | true |
 | std::from_chars | 335.378 | 1.71217 | 1.48167ms | 400 | 30 | 11378 | 1137.43 | 1.47501 | 2(Loss) | true |
@@ -511,7 +511,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint32-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint32-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 719.935 | 0.315496 | 6.60146ms | 4000 | 30 | 8383.82 | 5298.67 | 0.0192696 | 1(Win) | true |
 | std::from_chars | 345.66 | 2.23215 | 12.8873ms | 4000 | 30 | 1.82048e+06 | 11036 | 0.150644 | 2(Loss) | true |
@@ -522,7 +522,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint32-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint32-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 697.526 | 1.1287 | 65.4175ms | 40000 | 30 | 1.14309e+07 | 54688.9 | 0.980155 | 1(Win) | true |
 | std::from_chars | 364.229 | 0.556604 | 127.144ms | 40000 | 30 | 1.01949e+07 | 104733 | 1.11063 | 2(Loss) | true |
@@ -533,7 +533,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint32-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint32-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | std::from_chars STATISTICAL TIE DID NOT CONVERGE | 147.456 | 1.38623 | 3806.36ms | 400000 | 30 | 3.85823e+10 | 2.58701e+06 | 5.62727 | -(Tie) | false |
 | vn::from_chars STATISTICAL TIE | 146.231 | 1.14467 | 3864.61ms | 400000 | 30 | 2.67498e+10 | 2.60868e+06 | 1.11101 | 1(Tie) | true |
@@ -544,7 +544,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 763.933 | 1.8385 | 1.41196ms | 800 | 30 | 10113.9 | 998.7 | 3.09528 | 1(Win) | true |
 | std::from_chars | 354.867 | 0.271957 | 2.75208ms | 800 | 30 | 1025.58 | 2149.93 | 0.329156 | 2(Loss) | true |
@@ -555,7 +555,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 822.452 | 0.242162 | 11.3233ms | 8000 | 30 | 15138.9 | 9276.4 | 0.517179 | 1(Win) | true |
 | std::from_chars | 351.802 | 1.10095 | 25.8299ms | 8000 | 48 | 2.73626e+06 | 21686.6 | 0.143478 | 2(Loss) | true |
@@ -566,7 +566,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 790.576 | 0.958196 | 115.216ms | 80000 | 30 | 2.56521e+07 | 96504.2 | 0.632711 | 1(Win) | true |
 | std::from_chars | 335.309 | 0.477177 | 269.163ms | 80000 | 30 | 3.53647e+07 | 227533 | 0.522168 | 2(Loss) | true |
@@ -577,7 +577,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-mixed-sign-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars DID NOT CONVERGE | 165.662 | 3.34833 | 25017.5ms | 800000 | 30 | 7.13362e+11 | 4.60539e+06 | 10.3 | -(Win) | false |
 | std::from_chars DID NOT CONVERGE | 29.4388 | 7.66947 | 31872.2ms | 800000 | 48 | 1.89632e+14 | 2.59161e+07 | 41.8229 | -(Loss) | false |
@@ -588,7 +588,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-negative-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-negative-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 1132.52 | 2.28181 | 0.909416ms | 800 | 30 | 7088.78 | 673.667 | 0.622355 | 1(Win) | true |
 | strtoll/strtoull | 295.48 | 0.294739 | 3.14863ms | 800 | 30 | 1737.48 | 2582.03 | 1.79271 | 2(Loss) | true |
@@ -599,7 +599,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-negative-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-negative-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 1122.88 | 0.289138 | 8.15454ms | 8000 | 30 | 11578.3 | 6794.47 | 3.85387 | 1(Win) | true |
 | std::from_chars | 327.695 | 0.555212 | 27.2179ms | 8000 | 30 | 501279 | 23282 | 0.381031 | 2(Loss) | true |
@@ -610,7 +610,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-negative-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-negative-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 1223.12 | 0.104849 | 75.4933ms | 80000 | 30 | 128318 | 62376.5 | 0.232984 | 1(Win) | true |
 | std::from_chars | 348.357 | 0.614565 | 272.906ms | 80000 | 30 | 5.43487e+07 | 219011 | 0.739717 | 2(Loss) | true |
@@ -621,7 +621,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-negative-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-negative-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars DID NOT CONVERGE | 104.359 | 19.2778 | 18098.8ms | 800000 | 30 | 5.95881e+13 | 7.31075e+06 | 3.84523 | -(Win) | false |
 | std::from_chars STATISTICAL TIE DID NOT CONVERGE | 21.198 | 9.53245 | 24304.7ms | 800000 | 30 | 3.5312e+14 | 3.59912e+07 | 14.9731 | -(Tie) | false |
@@ -632,7 +632,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 1210.12 | 0.879434 | 0.814208ms | 800 | 30 | 922.257 | 630.467 | 0.723581 | 1(Win) | true |
 | std::from_chars STATISTICAL TIE DID NOT CONVERGE | 289.105 | 2.05265 | 3.17667ms | 800 | 30 | 88027.3 | 2638.97 | 6.80472 | -(Tie) | false |
@@ -643,7 +643,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 1262.8 | 0.264715 | 7.37533ms | 8000 | 30 | 7673.47 | 6041.67 | 0.386364 | 1(Win) | true |
 | std::from_chars | 361.584 | 0.137727 | 25.576ms | 8000 | 30 | 25335 | 21099.9 | 0.236251 | 2(Loss) | true |
@@ -654,7 +654,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 1216.62 | 1.82895 | 74.8953ms | 80000 | 30 | 3.94635e+07 | 62709.7 | 0.137701 | 1(Win) | true |
 | std::from_chars | 358.01 | 0.315067 | 259.719ms | 80000 | 30 | 1.35243e+07 | 213106 | 0.0475577 | 2(Loss) | true |
@@ -665,7 +665,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/int64-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/int64-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars DID NOT CONVERGE | 197.403 | 6.4544 | 16515ms | 800000 | 30 | 1.86683e+12 | 3.86487e+06 | 7.7716 | -(Win) | false |
 | std::from_chars | 165.2 | 1.2407 | 12026.9ms | 800000 | 30 | 9.84959e+10 | 4.61828e+06 | 1.24771 | 2(Loss) | true |
@@ -676,7 +676,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint64-positive-integer_count%5b100%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint64-positive-integer_count%5b100%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 784.783 | 1.77027 | 1.25125ms | 800 | 30 | 8885.52 | 972.167 | 0.278504 | 1(Win) | true |
 | std::from_chars | 350.326 | 0.908084 | 2.74437ms | 800 | 30 | 11733 | 2177.8 | 0.125352 | 2(Loss) | true |
@@ -687,7 +687,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint64-positive-integer_count%5b1000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint64-positive-integer_count%5b1000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 790.024 | 2.65169 | 11.5166ms | 8000 | 30 | 1.96728e+06 | 9657.17 | 1.65217 | 1(Win) | true |
 | std::from_chars | 338.666 | 0.125619 | 27.7682ms | 8000 | 30 | 24025.4 | 22527.8 | 1.50982 | 2(Loss) | true |
@@ -698,7 +698,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint64-positive-integer_count%5b10000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint64-positive-integer_count%5b10000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | vn::from_chars | 830.195 | 0.21751 | 111.541ms | 80000 | 30 | 1.19867e+06 | 91898.8 | 0.0306454 | 1(Win) | true |
 | std::from_chars | 358.719 | 0.611538 | 257.6ms | 80000 | 30 | 5.07505e+07 | 212685 | 0.0451169 | 2(Loss) | true |
@@ -709,7 +709,7 @@ Latest Results: (Nov 29, 2026)
 
 <p align="left"><a href="./graphs/macOS-Clang/str-to-int-uniform-value/uint64-positive-integer_count%5b100000%5d_Results.png" target="_blank"><img src="./graphs/macOS-Clang/str-to-int-uniform-value/uint64-positive-integer_count%5b100000%5d_Results.png?raw=true" alt="" width="400"/></a></p>
 
-| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| Library | Throughput (MiB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
 | ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
 | strtoll/strtoull STATISTICAL TIE DID NOT CONVERGE | 86.3916 | 12.3416 | 31716.2ms | 800000 | 48 | 5.70192e+13 | 8.83118e+06 | 0.547499 | -(Tie) | false |
 | std::from_chars STATISTICAL TIE DID NOT CONVERGE | 71.9234 | 5.21307 | 20023.1ms | 800000 | 30 | 9.17377e+12 | 1.06077e+07 | 15.4881 | -(Tie) | false |

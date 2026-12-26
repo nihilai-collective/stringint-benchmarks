@@ -1,3 +1,3 @@
-Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Library,Throughput (MiB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
 vn (unchecked core),2611.84,1.94752,87.2499ms,193810,30,5.69833e+07,70766.9,0.900353,Win,true
 jeaiii::to_text,1888.72,1.74622,118.283ms,193809,30,8.76055e+07,97860.3,3.46679,Loss,true
